@@ -4,9 +4,10 @@
 
 An ALX Git exercise: create a local repository and push it to GitHub.
 
-## Features
+## Contents
 
-- Local repository creation and first push (`hello.txt`)
+- `README.md` — this file
+- `hello.txt` — the first file committed and pushed during the exercise
 
 ## Tech Stack
 
@@ -14,12 +15,12 @@ An ALX Git exercise: create a local repository and push it to GitHub.
 
 ## Getting Started
 
-Documentation-only repository — no app to run.
+Documentation/exercise repository — there is no app to run.
 
 ## Status
 
-ALX Git exercise (2024).
+Archived ALX Git exercise (2024).
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
